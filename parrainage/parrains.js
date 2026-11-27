@@ -15,5 +15,6 @@ window.PARRAINAGE = {
   paiement: "leetchi",                         // tous les dons vont sur la cagnotte Leetchi
   parrains: [
     // { nom: "Prénom Nom", de: 1, a: 1, message: "facultatif" },
+    { nom: "Anonyme", de: 1, a: 500 },
   ]
 };
