@@ -2,7 +2,7 @@
 
 Site officiel de l'association étudiante **La 4L Sans Freins**, engagée dans la 30ème édition du 4L Trophy en février 2027.
 
-Quatre étudiants du BUT GEA de l'IUT d'Orléans, deux Renault 4, 6 000 km entre Biarritz et Marrakech, pour acheminer des fournitures scolaires aux enfants du sud marocain.
+Cinq étudiants du BUT GEA de l'IUT d'Orléans, une Renault 4 de location, 6 000 km entre Biarritz et Marrakech, pour acheminer des fournitures scolaires aux enfants du sud marocain.
 
 ---
 
